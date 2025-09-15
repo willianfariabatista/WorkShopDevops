@@ -1,0 +1,7 @@
+{
+    "objectscript.conn": {
+        "server": "iris2025",
+        "ns": "DEMO",
+        "active": true
+    }
+}
